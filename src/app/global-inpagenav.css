@@ -1,0 +1,24 @@
+.in-page-nav {
+  position: sticky;
+  top: 0;
+  height: auto;
+  width: 100%;
+  z-index: 2
+}
+.in-page-nav .tabs__link {
+  text-decoration: none;
+  text-align: center;
+  display: inline-block
+}
+.in-page-nav .tabs__link::after {
+  background: 0 0
+}
+.in-page-nav .tabs__link.active::after {
+  background-color: var(--dark-teal)
+}
+@media (min-width:992px) {
+  .in-page-nav .tabs__item {
+    width: -moz-max-content;
+    width: max-content
+  }
+}

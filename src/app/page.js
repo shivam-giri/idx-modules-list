@@ -1,65 +1,63 @@
-import Image from "next/image";
+import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="container py-5">
+      <header className="mb-5 pb-4 border-bottom">
+        <h1 className="display-4 fw-bold">IDX UI Modules Library</h1>
+        <p className="lead text-muted">A collection of converted Next.js + Bootstrap UI components.</p>
+      </header>
+
+      <div className="row g-4">
+        {/* Hero Banners */}
+        <div className="col-md-6">
+          <div className="card h-100 shadow-sm border-0">
+            <div className="card-header bg-primary text-white fw-semibold">
+              Hero Banners
+            </div>
+            <ul className="list-group list-group-flush">
+              <li className="list-group-item">
+                <Link href="/hero-banners/simple-hero-banner" className="text-decoration-none">Simple Hero Banner</Link>
+              </li>
+              <li className="list-group-item">
+                <Link href="/hero-banners/carousel-banner" className="text-decoration-none">Carousel Banner</Link>
+              </li>
+              <li className="list-group-item">
+                <Link href="/hero-banners/carousel-banner-share-price" className="text-decoration-none">Carousel Banner With Share Price</Link>
+              </li>
+              <li className="list-group-item">
+                <Link href="/hero-banners/carousel-banner-thumbnails" className="text-decoration-none">Carousel Banner with Thumbnails</Link>
+              </li>
+            </ul>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* Page Banners */}
+        <div className="col-md-6">
+          <div className="card h-100 shadow-sm border-0">
+            <div className="card-header bg-success text-white fw-semibold">
+              Page Banners
+            </div>
+            <ul className="list-group list-group-flush">
+              <li className="list-group-item">
+                <Link href="/page-banners/simple-page-banner" className="text-decoration-none">Simple Page Banner</Link>
+              </li>
+              <li className="list-group-item">
+                <Link href="/page-banners/full-width-page-banner" className="text-decoration-none">Full Width Page Banner</Link>
+              </li>
+              <li className="list-group-item">
+                <Link href="/page-banners/simple-page-banner-image" className="text-decoration-none">Simple Page Banner with Image</Link>
+              </li>
+              <li className="list-group-item">
+                <Link href="/page-banners/tall-full-width-page-banner" className="text-decoration-none">Tall Full Width Page Banner</Link>
+              </li>
+              <li className="list-group-item">
+                <Link href="/page-banners/image-banner-page-title" className="text-decoration-none">Image Banner with Page Title</Link>
+              </li>
+            </ul>
+          </div>
         </div>
-      </main>
+      </div>
     </div>
   );
 }
